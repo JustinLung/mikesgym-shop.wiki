@@ -16,6 +16,9 @@ Na het analyseren van de huidige website, heb ik een naar een aantal voorbeelden
 ## Project Board
 Tijdens dit project, heb ik een aantal user stories geschreven. Deze user stories, worden vervolgens in taken verdeeld. Deze taken heb ik omgezet naar issues en staan nu in het [Project Board](https://github.com/users/JustinLung/projects/4/views/1). Hierdoor kan ik een aantal issues labelen met behulp van de T-Shirt Sizing methode, om te bekijken hoe groot een user story is.
 
+## Debriefing
+Tijdens de analysefase, heb ik ook een debriefing gehouden met mijn opdrachtgever Montell Spaink. Hierbij hebben wij een aantal randvoorwaarden opgesteld en een opleveringsdatum besproken.
+
 ## Definition of Done
 Verder heb ik voor elke taak een Definition of Done beschreven. Hierbij wordt er duidelijk geschreven wanneer de taak definitief klaar is.
 - [ ] Het component is responsive
