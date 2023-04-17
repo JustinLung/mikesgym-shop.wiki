@@ -14,7 +14,7 @@ Ook maakt de huidige website van Mikes Gym niet gebruik van semantische HTML. Hi
 Na het analyseren van de huidige website, heb ik een naar een aantal voorbeelden gezocht op google voor een webshop. Op sites zoals Dribbble en Behance worden er een aantal voorbeelden laten zien. Ook heb ik voorbeelden gebruikt zoals Legends Sports en grotere webshops zoals bol.com
 
 ## Project Board
-Tijdens dit project, heb ik een aantal user stories geschreven. Deze user stories, worden vervolgens in taken verdeeld. Deze taken heb ik omgezet naar issues en staan nu in het [Project Board](). Hierdoor kan ik een aantal issues labelen met behulp van de T-Shirt Sizing methode, om te bekijken hoe groot een user story is.
+Tijdens dit project, heb ik een aantal user stories geschreven. Deze user stories, worden vervolgens in taken verdeeld. Deze taken heb ik omgezet naar issues en staan nu in het [Project Board](https://github.com/users/JustinLung/projects/4/views/1). Hierdoor kan ik een aantal issues labelen met behulp van de T-Shirt Sizing methode, om te bekijken hoe groot een user story is.
 
 ## Definition of Done
 Verder heb ik voor elke taak een Definition of Done beschreven. Hierbij wordt er duidelijk geschreven wanneer de taak definitief klaar is.
