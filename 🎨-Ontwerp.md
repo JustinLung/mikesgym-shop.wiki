@@ -4,9 +4,8 @@ Na de analysefase ben ik verder gegaan naar de ontwerpfase. Hierbij heb ik tijde
 
 ## Figma Prototype
 
-## Feedback
-
-- Tijdens de code en design review heb ik wat feedback ontvangen.
+## Feedback  
+Tijdens de code en design review heb ik wat feedback ontvangen.
  
 
 ## Ontwerp na feedback
