@@ -2,12 +2,24 @@ Tijdens de meesterproef, heb ik gekozen om een webshop te bouwen voor de sportsc
 
 ![Mike Passenier met Jamal Ben Saddik](https://mikesgym.com/wp-content/uploads/2022/08/mikesgym-voorpaginamobiel.jpg)
 
-## Debriefing
+## Analyseren huidige website
+Op de huidige website van Mikes Gym, ben ik een aantal dingen tegen gekomen. Denk hierbij aan dat de navigatiebalk niet goed te lezen is op de homepagina aangezien het contrast niet goed is. Dit heeft dus wat verbetering nodig op gebied van accessibility.
+<img width="1470" alt="Screenshot 2023-04-17 at 17 19 06" src="https://user-images.githubusercontent.com/34651215/232532800-6b812c27-ed2f-44de-98c1-a6b22ebff946.png">
+
+Ook maakt de huidige website van Mikes Gym niet gebruik van semantische HTML. Hier ga ik op letten bij het bouwen van de webshop.
+
+<img width="1470" alt="Screenshot 2023-04-17 at 17 21 15" src="https://user-images.githubusercontent.com/34651215/232533402-4e822bd5-d016-4b5b-a115-1d782fb5b0f0.png">
 
 ## Desk Research
+Na het analyseren van de huidige website, heb ik een naar een aantal voorbeelden gezocht op google voor een webshop. Op sites zoals Dribbble en Behance worden er een aantal voorbeelden laten zien. Ook heb ik voorbeelden gebruikt zoals Legends Sports en grotere webshops zoals bol.com
 
 ## Project Board
+Tijdens dit project, heb ik een aantal user stories geschreven. Deze user stories, worden vervolgens in taken verdeeld. Deze taken heb ik omgezet naar issues en staan nu in het [Project Board](). Hierdoor kan ik een aantal issues labelen met behulp van de T-Shirt Sizing methode, om te bekijken hoe groot een user story is.
 
 ## Definition of Done
+Verder heb ik voor elke taak een Definition of Done beschreven. Hierbij wordt er duidelijk geschreven wanneer de taak definitief klaar is.
+- [ ] Het component is responsive
+- [ ] Het component is getest (browser test & user test)
+- [ ] Het component volgt de style van het project 
 
 Na de analysefase, was ik verder gegaan naar de bouwfase.
