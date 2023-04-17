@@ -17,7 +17,37 @@ Na het analyseren van de huidige website, heb ik een naar een aantal voorbeelden
 Tijdens dit project, heb ik een aantal user stories geschreven. Deze user stories, worden vervolgens in taken verdeeld. Deze taken heb ik omgezet naar issues en staan nu in het [Project Board](https://github.com/users/JustinLung/projects/4/views/1). Hierdoor kan ik een aantal issues labelen met behulp van de T-Shirt Sizing methode, om te bekijken hoe groot een user story is.
 
 ## Debriefing
-Tijdens de analysefase, heb ik ook een debriefing gehouden met mijn opdrachtgever Montell Spaink. Hierbij hebben wij een aantal randvoorwaarden opgesteld en een opleveringsdatum besproken.
+_Tijdens de analysefase, heb ik ook een debriefing gehouden met mijn opdrachtgever Montell Spaink. Hierbij hebben wij een aantal randvoorwaarden opgesteld en een opleveringsdatum besproken._
+
+Naam: Justin Lung
+Datum: 17 april 2023
+Project: Mikes Gym Shop
+Opdrachtgever: Montell Spaink
+Versie: 1
+
+### Contactgegevens
+- Bedrijf: Mike’s Gym
+- Naam: Montell Spaink
+- E-mail:  [motell@outlook.com](mailto:motell@outlook.com)
+- Telefoonnummer +31 6 50496650  
+- Aanvraag 17 april 2023
+
+### Achtergrondinformatie
+Mike's Gym is een sportschool opgericht door de bekende Mike Passenier, trainer van bekende kickboksers zoals Badr Hari, Melvin Manhoef en Gökhan Saki. Hierbij is er een nieuwe webshop nodig voor de sportschool aangezien het nogal moeilijk is om een product toe te voegen aan hun headless CMS.
+
+### Omschrijving
+Mike’s Gym wil een nieuwe webshop omdat het nu te moeilijk is om producten via Woocommerce Wordpress te uploaden. Ook wil Mike’s Gym graag dat de stimulatie van de online verkoop verbeterd wordt. 
+
+### Doelstelling
+Het doel van de webshop is om meer klanten te laten stimuleren om producten van Mike’s Gym te kopen. Hierbij is het ook belangrijk als admin van de site om makkelijk producten toe te voegen aan de site. Naast deze eisen is het ook belangrijk dat er met ideal betaalt kan worden.
+Randvoorwaarden
+- De website moet voldoen aan de huisstijl
+- Je kan producten toevoegen als admin
+- Je kan betalen met ideal
+- De website moet responsive zijn.
+
+### Oplevering
+Op vrijdag 16 juni wordt er een webshop geleverd die accessible is, hoe je makkelijk een product kan toevoegen als admin en hoe je makkelijk als gebruiker een product kan betalen en afrekenen.
 
 ## Definition of Done
 Verder heb ik voor elke taak een Definition of Done beschreven. Hierbij wordt er duidelijk geschreven wanneer de taak definitief klaar is.
