@@ -1,0 +1,1 @@
+De website is via [Vercel](https://mikesgym-shop.vercel.app/) geïntegreerd.
