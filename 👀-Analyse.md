@@ -55,4 +55,7 @@ Verder heb ik voor elke taak een Definition of Done beschreven. Hierbij wordt er
 - [ ] Het component is getest (browser test & user test)
 - [ ] Het component volgt de style van het project 
 
+## Planning
+Via Google Calendar heb ik een planning gemaakt waarbij er te zien is wat de planning is voor de dag. Elke dag t/m de week van de oplevering heb ik een daily standup ingeplanned waarbij ik bespreek wat ik op die dag ga doen. 
+
 Na de analysefase, was ik verder gegaan naar de bouwfase.
