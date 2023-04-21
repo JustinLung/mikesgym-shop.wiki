@@ -13,6 +13,7 @@ Mike's Gym heeft al een huisstijl voor de website. De huisstijl heb ik overgenom
 ### Detail page
 
 ### Cart
+![cart-schetsen](https://user-images.githubusercontent.com/34651215/233683057-2990932d-fa52-4c63-8f95-1a2b7b45169f.jpeg)
 
 ## Figma Prototype
 
@@ -22,6 +23,7 @@ Mike's Gym heeft al een huisstijl voor de website. De huisstijl heb ik overgenom
 ### Detail page
 
 ### Cart
+![cart-figma](https://user-images.githubusercontent.com/34651215/233682911-660d4ecc-0854-40c3-851c-19f4ab515d74.png)
 
 ## Feedback  
 Tijdens de code en design review heb ik wat feedback ontvangen.
