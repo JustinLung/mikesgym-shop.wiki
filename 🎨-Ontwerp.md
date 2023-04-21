@@ -2,7 +2,19 @@ Na de analysefase ben ik verder gegaan naar de ontwerpfase. Hierbij heb ik tijde
 
 ## Pen en papieren breakdown schetsen
 
+### Homepage
+
+### Detail page
+
+### Cart
+
 ## Figma Prototype
+
+### Homepage
+
+### Detail page
+
+### Cart
 
 ## Feedback  
 Tijdens de code en design review heb ik wat feedback ontvangen.
