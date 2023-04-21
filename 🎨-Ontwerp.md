@@ -1,8 +1,14 @@
 Na de analysefase ben ik verder gegaan naar de ontwerpfase. Hierbij heb ik tijdens de ontwerpfase een aantal schetsen gemaakt met behulp van pen en papier met daarbij een aantal breakdown schetsen om een beter beeld te krijgen wat voor HTML elementen er gebruikt moeten worden. Nadat ik met pen en papier een aantal schetsen heb gemaakt, heb ik Figma prototype uitgewerkt.
 
+## Huisstijl
+Mike's Gym heeft al een huisstijl voor de website. De huisstijl heb ik overgenomen om een beter beeld te krijgen wat voor componenten, typografie en kleuren ik moet gaan gebruiken voor de webshop.
+
+![huisstijl](https://user-images.githubusercontent.com/34651215/233679403-54f0285b-d6cb-4d55-9403-fc1c8a55c2c4.png)
+
 ## Pen en papieren breakdown schetsen
 
 ### Homepage
+![homepage-schetsen](https://user-images.githubusercontent.com/34651215/233680118-6797059f-1d7c-41e0-a3b0-36dbf8be2e15.jpeg)
 
 ### Detail page
 
@@ -11,6 +17,7 @@ Na de analysefase ben ik verder gegaan naar de ontwerpfase. Hierbij heb ik tijde
 ## Figma Prototype
 
 ### Homepage
+![homepage-figma](https://user-images.githubusercontent.com/34651215/233680296-2d631811-1fcb-40f2-9765-6cb1139fcc29.png)
 
 ### Detail page
 
