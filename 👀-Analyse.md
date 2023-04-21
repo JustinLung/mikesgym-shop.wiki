@@ -58,4 +58,6 @@ Verder heb ik voor elke taak een Definition of Done beschreven. Hierbij wordt er
 ## Planning
 Via Google Calendar heb ik een planning gemaakt waarbij er te zien is wat de planning is voor de dag. Elke dag t/m de week van de oplevering heb ik een daily standup ingeplanned waarbij ik bespreek wat ik op die dag ga doen. 
 
+[Google Calendar](https://calendar.google.com/calendar/u/0?cid=MzZlNzRlZGNjZmRhZTI3YWY4OTU3YjZhMWE1NTAzZGMzZTA3MWM3NGU0MzQ3YjE4MTI2OTA2Y2Q5ZTllODQzZkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
+
 Na de analysefase, was ik verder gegaan naar de bouwfase.
