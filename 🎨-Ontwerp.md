@@ -11,6 +11,7 @@ Mike's Gym heeft al een huisstijl voor de website. De huisstijl heb ik overgenom
 ![homepage-schetsen](https://user-images.githubusercontent.com/34651215/233680118-6797059f-1d7c-41e0-a3b0-36dbf8be2e15.jpeg)
 
 ### Detail page
+![detail-schetsen](https://user-images.githubusercontent.com/34651215/233790516-0a4ace0d-4d04-4008-acb8-64330d9a240e.jpg)
 
 ### Cart
 ![cart-schetsen](https://user-images.githubusercontent.com/34651215/233683057-2990932d-fa52-4c63-8f95-1a2b7b45169f.jpeg)
@@ -25,9 +26,8 @@ Mike's Gym heeft al een huisstijl voor de website. De huisstijl heb ik overgenom
 
 ### Cart
 ![cart-figma](https://user-images.githubusercontent.com/34651215/233682911-660d4ecc-0854-40c3-851c-19f4ab515d74.png)
+ 
+## Ontwerp na feedback
 
 ## Feedback  
 Tijdens de code en design review heb ik wat feedback ontvangen.
- 
-
-## Ontwerp na feedback
