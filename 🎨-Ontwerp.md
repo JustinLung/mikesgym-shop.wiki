@@ -21,6 +21,7 @@ Mike's Gym heeft al een huisstijl voor de website. De huisstijl heb ik overgenom
 ![homepage-figma](https://user-images.githubusercontent.com/34651215/233680296-2d631811-1fcb-40f2-9765-6cb1139fcc29.png)
 
 ### Detail page
+![detail-figma](https://user-images.githubusercontent.com/34651215/233789776-f3d5ae1f-97d1-4885-9494-56ad5979f143.png)
 
 ### Cart
 ![cart-figma](https://user-images.githubusercontent.com/34651215/233682911-660d4ecc-0854-40c3-851c-19f4ab515d74.png)
