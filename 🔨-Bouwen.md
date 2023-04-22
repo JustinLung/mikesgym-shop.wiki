@@ -1,11 +1,13 @@
 Na de ontwerpfase, ben ik verder gegaan naar de bouwfase. Tijdens dit project ben ik bezig geweest met Sveltekit, Hygraph, Tailwind en Stripe als betaling. Aangezien er veel producten komen op de website met veel afbeeldingen, wil ik graag werken met Sveltekit, zodat de website een betere performance krijgt. Ook wil ik graag met Tailwind werken, aangezien het erg makkelijk en snel is om UI's uit te bouwen. 
 
 ## Tailwind
-Tailwind is een UI Library, waarbij er een aantal utility classes worden gebruikt om je componenten te stylen. 
+Tailwind CSS is een open source CSS-framework. Het belangrijkste kenmerk van deze library is dat het, in tegenstelling tot andere CSS-frameworks zoals Bootstrap, geen reeks vooraf gedefinieerde classes biedt voor elementen zoals knoppen of tabellen.
 
 ## Sveltekit
+Sveltekit is een framework voor het bouwen van webapplicaties met het Svelte JavaScript-framework. Svelte een framework dat verschilt van andere, zoals React en Vue, om de eenvoudige reden dat het een compiler is en niet alleen een runtime-library.
 
 ## Stripe
+Stripe Checkout is een kant-en-klare, gehoste betalingspagina die is geoptimaliseerd voor conversie. Of u nu eenmalige aankopen of abonnementen aanbiedt, gebruik Checkout om eenvoudig en veilig online betalingen te accepteren.
 
 ## Hygraph
 Verder heb ik het headless CMS Hygraph gebruikt. Hierbij worden er producten gerendered in mijn applicatie. Hygraph is een headless CMS waarbij de data wordt opgehaald met behulp van GraphQL. Hierdoor kan ik een aantal queries schrijven die ik specifiek nodig heb.
