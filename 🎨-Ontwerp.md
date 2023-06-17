@@ -26,8 +26,11 @@ Mike's Gym heeft al een huisstijl voor de website. De huisstijl heb ik overgenom
 
 ### Cart
 ![cart-figma](https://user-images.githubusercontent.com/34651215/233682911-660d4ecc-0854-40c3-851c-19f4ab515d74.png)
- 
-## Ontwerp na feedback
+
+
+## Feedback  
+Tijdens de code en design review heb ik wat feedback ontvangen.
+
 - Total items in cart groter
 - spacing
 - Nav items centeren
@@ -37,6 +40,3 @@ Mike's Gym heeft al een huisstijl voor de website. De huisstijl heb ik overgenom
 - Discount code input minder groot
 - Continue to checkout volledige breedte maken (winkelmandje)
 - Filter label
-
-## Feedback  
-Tijdens de code en design review heb ik wat feedback ontvangen.
